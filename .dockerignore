@@ -1,0 +1,14 @@
+.git
+.env
+.env.*
+node_modules
+dist
+test-results
+playwright-report
+logs
+backups
+投诉类型与来源_时间热力立方体_初版(2).html
+
+*.csv
+src/data/cashier-samples.json
+*.png

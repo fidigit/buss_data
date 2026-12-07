@@ -1,0 +1,17 @@
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-18082}:18082"
+    environment:
+      MYSQL_HOST: "${MYSQL_HOST:-10.130.87.26}"
+      MYSQL_PORT: "${MYSQL_PORT:-10130}"
+      MYSQL_USER: "${MYSQL_USER:-sodadev_o}"
+      MYSQL_PASSWORD: "${MYSQL_PASSWORD:-}"
+      MYSQL_DATABASE: "${MYSQL_DATABASE:-hiido_report}"
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+
+

@@ -1,0 +1,21 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+test-results/
+playwright-report/
+logs/
+backups/
+*.log
+.DS_Store
+Thumbs.db
+/scripts/run-server.ps1
+# 保留本地原件；当前数据位于src/data/report.json。
+/投诉类型与来源_时间热力立方体_初版(2).html
+
+# Local cashier exports and reference previews
+*.csv
+/src/data/cashier-samples.json
+/各阶段耗时分布-*.png
+/收银台耗时分布-*.png

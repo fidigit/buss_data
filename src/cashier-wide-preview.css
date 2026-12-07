@@ -1,0 +1,24 @@
+/* Optional desktop layout. Remove this stylesheet import to restore the original. */
+@media (min-width: 1360px) {
+  .report-shell.cashier {
+    box-sizing: content-box;
+    max-width: 1510px;
+    width: calc(100% - 72px);
+    padding-inline: 0;
+    container-type: inline-size;
+  }
+
+  /* Original desktop spacing expressed against the original 1250px shell. */
+  .cashier .co { padding-inline: clamp(2.72cqw, 2.5vw, 3.04cqw); }
+  .cashier .co-card { padding-inline: clamp(2.39cqw, 2.2vw, 2.56cqw); }
+  .cashier :is(.report-header, .filter-bar, .cash-navigation, .cash-body) { padding-inline: 2.56cqw; }
+  .cashier .timing-hero { margin-inline: 2.56cqw; padding-inline: 2.88cqw; }
+
+  /* The details panel already has its own desktop gutters. */
+  .cashier .visit-detail-panel {
+    width: 100%;
+    margin-inline: 0;
+    transform: none;
+  }
+  .cashier .visit-details { padding-inline: clamp(12px, 1.2vw, 20px); }
+}
